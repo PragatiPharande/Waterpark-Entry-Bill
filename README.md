@@ -26,7 +26,9 @@ int Telephone;
     int age;
     printf("\n\n Enter your age:    "  );
     scanf("%d",&age);
+     printf("\n =====================================================================");
 if ( age <=18)
+
 {
 printf("\nYou are underage\nEntry fees=200");
 }
@@ -37,4 +39,3 @@ else
 
 return 0;
 }
-rogram
